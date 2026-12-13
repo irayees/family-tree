@@ -139,6 +139,7 @@
 2 SURN Gafoor
 1 SEX F
 1 FAMS @F12@
+1 FAMC @F77@
 0 @I20@ INDI
 1 NAME Sameeha /Shafik/
 2 GIVN Sameeha
@@ -1795,6 +1796,43 @@
 1 SEX F
 1 DEAT Y
 1 FAMS @F76@
+0 @I221@ INDI
+1 NAME Ghafoor /Jaffer/
+2 GIVN Ghafoor
+2 SURN Jaffer
+1 SEX M
+1 FAMS @F77@
+0 @I222@ INDI
+1 NAME Haseena /Kasim/
+2 GIVN Haseena
+2 SURN Kasim
+1 SEX F
+1 FAMS @F77@
+0 @I223@ INDI
+1 NAME Zaheer /Ghafoor (AUH)/
+2 GIVN Zaheer
+2 SURN Ghafoor (AUH)
+1 SEX M
+1 FAMS @F78@
+1 FAMC @F77@
+0 @I224@ INDI
+1 NAME Sabiha /Munir/
+2 GIVN Sabiha
+2 SURN Munir
+1 SEX F
+1 FAMS @F78@
+0 @I225@ INDI
+1 NAME Ayub /Zaheer/
+2 GIVN Ayub
+2 SURN Zaheer
+1 SEX M
+1 FAMC @F78@
+0 @I226@ INDI
+1 NAME Zayna /Zaheer/
+2 GIVN Zayna
+2 SURN Zaheer
+1 SEX F
+1 FAMC @F78@
 0 @F1@ FAM
 1 HUSB @I6@
 1 WIFE @I1@
@@ -2389,5 +2427,17 @@
 0 @F76@ FAM
 1 HUSB @I216@
 1 WIFE @I220@
+1 _CURRENT Y
+0 @F77@ FAM
+1 HUSB @I221@
+1 WIFE @I222@
+1 CHIL @I19@
+1 CHIL @I223@
+1 _CURRENT Y
+0 @F78@ FAM
+1 HUSB @I223@
+1 WIFE @I224@
+1 CHIL @I225@
+1 CHIL @I226@
 1 _CURRENT Y
 0 TRLR
