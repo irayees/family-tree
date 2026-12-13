@@ -70,6 +70,7 @@
 2 GIVN Mariam
 2 SURN Bai
 1 SEX F
+1 DEAT Y
 1 FAMS @F8@
 1 FAMC @F2@
 0 @I10@ INDI
@@ -85,6 +86,7 @@
 2 GIVN AbdulGafoor
 2 SURN Sait
 1 SEX M
+1 DEAT Y
 1 FAMS @F10@
 1 FAMC @F2@
 0 @I12@ INDI
@@ -1863,6 +1865,19 @@
 2 SURN Sait
 1 SEX M
 1 FAMC @F79@
+0 @I231@ INDI
+1 NAME Mohamed Shafi /Sait/
+2 GIVN Mohamed Shafi
+2 SURN Sait
+1 SEX M
+1 DEAT Y
+1 FAMC @F79@
+0 @I232@ INDI
+1 NAME Mohamed Haneef /Sait/
+2 GIVN Mohamed Haneef
+2 SURN Sait
+1 SEX M
+1 FAMC @F79@
 0 @F1@ FAM
 1 HUSB @I6@
 1 WIFE @I1@
@@ -2476,6 +2491,8 @@
 1 CHIL @I221@
 1 CHIL @I229@
 1 CHIL @I230@
+1 CHIL @I231@
+1 CHIL @I232@
 1 _CURRENT Y
 0 @F80@ FAM
 1 HUSB @I227@
