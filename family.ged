@@ -1797,8 +1797,8 @@
 1 DEAT Y
 1 FAMS @F76@
 0 @I221@ INDI
-1 NAME Ghafoor /Jaffer/
-2 GIVN Ghafoor
+1 NAME Gafoor /Jaffer/
+2 GIVN Gafoor
 2 SURN Jaffer
 1 SEX M
 1 FAMS @F77@
@@ -1810,9 +1810,9 @@
 1 SEX F
 1 FAMS @F77@
 0 @I223@ INDI
-1 NAME Zaheer /Ghafoor (AUH)/
+1 NAME Zaheer /Gafoor (AUH)/
 2 GIVN Zaheer
-2 SURN Ghafoor (AUH)
+2 SURN Gafoor (AUH)
 1 SEX M
 1 FAMS @F78@
 1 FAMC @F77@
@@ -1842,14 +1842,7 @@
 1 DEAT Y
 1 FAMS @F79@
 1 FAMS @F80@
-0 @I228@ INDI
-1 NAME Rahmat /Bai/
-2 GIVN Rahmat
-2 SURN Bai
-1 SEX F
-1 DEAT Y
-1 FAMS @F80@
-1 FAMS @F79@
+1 FAMS @F81@
 0 @I229@ INDI
 1 NAME AbdurRaheem /Sait/
 2 GIVN AbdurRaheem
@@ -1863,6 +1856,13 @@
 2 SURN Sait
 1 SEX M
 1 FAMC @F80@
+0 @I231@ INDI
+1 NAME Rahmat /Bai/
+2 GIVN Rahmat
+2 SURN Bai
+1 SEX F
+1 DEAT Y
+1 FAMS @F81@
 0 @F1@ FAM
 1 HUSB @I6@
 1 WIFE @I1@
@@ -2472,13 +2472,15 @@
 1 _CURRENT Y
 0 @F79@ FAM
 1 HUSB @I227@
-1 WIFE @I228@
 1 CHIL @I221@
 1 _CURRENT Y
 0 @F80@ FAM
 1 HUSB @I227@
-1 WIFE @I228@
 1 CHIL @I229@
 1 CHIL @I230@
+1 _CURRENT Y
+0 @F81@ FAM
+1 HUSB @I227@
+1 WIFE @I231@
 1 _CURRENT Y
 0 TRLR
